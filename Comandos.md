@@ -1,4 +1,4 @@
-# Atividade em classe
+### Atividade em classe
 
 a. $ nl [arquivo]
 
@@ -9,7 +9,7 @@ c. $ find . -name "*Test.java" | wc -l
 d. $ find . -name "*.java" | grep -r "main
 
 ***
-# Atividade Supervisionada
+### Atividade Supervisionada
 
 a. O comando history permite a visualização dos últimos comandos executados pelo bash
 
