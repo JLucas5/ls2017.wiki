@@ -11,12 +11,12 @@ d. $ find . -name "*.java" | grep -r "main
 ***
 ### Atividade Supervisionada
 
-a. O comando history permite a visualização dos últimos comandos executados pelo bash
+i. O comando history permite a visualização dos últimos comandos executados pelo bash
 
-b. $ info history
+ii. $ info history
 
-c. O comando tem a função de copiar e sincronizar arquivos e diretórios remotamente
+iii. O comando tem a função de copiar e sincronizar arquivos e diretórios remotamente
 
-d. & tail -f "arquivo.log"
+iv. & tail -f "arquivo.log"
 
 
