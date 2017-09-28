@@ -1,4 +1,4 @@
-O software utilizado na análise pode ser encontrado no seguinte repositório: [github.com/edionay/companheira](github.com/edionay/companheira)
+O software utilizado na análise pode ser encontrado no seguinte repositório: [github.com/edionay/companheira](https://github.com/edionay/companheira)
 
 <center><h3>PMD report</h3></center><center><h3>Problems found</h3></center><table align="center" cellspacing="0" cellpadding="3"><tr>
 <th>#</th><th>File</th><th>Line</th><th>Problem</th></tr>
